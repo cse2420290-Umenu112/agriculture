@@ -1,0 +1,236 @@
+/* ================= GENERAL ================= */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.navbar .nav-link {
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    opacity: 0.85;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    background: #f4fbf4;
+    padding: 60px 0;
+}
+
+.hero-section h1 {
+    margin-bottom: 15px;
+}
+
+.hero-section p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ================= HOMEPAGE IMAGE ================= */
+
+.homepage-image {
+    width: 100%;
+    max-width: 850px;
+    height: 380px;
+    object-fit: cover;
+}
+
+
+/* ================= CARDS ================= */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ================= BUTTONS ================= */
+
+.btn {
+    border-radius: 6px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    margin-top: 0;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 40px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .homepage-image {
+        height: 250px;
+    }
+
+    .hero-section .btn {
+        margin-bottom: 10px;
+    }
+}
+/* Farming Guides Hero */
+
+.guide-hero {
+    min-height: 350px;
+    background-image: url("../images/farmers.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.guide-overlay {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 20px;
+}
+/* ================= CROP IMAGES ================= */
+
+.crop-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+/* ================= CROP DETAILS HERO ================= */
+
+.crop-hero {
+    min-height: 350px;
+    background-image: url("../images/vegetables.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.crop-overlay {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 20px;
+}
+/* ================= PEST CONTROL ================= */
+
+.pest-hero {
+    min-height: 350px;
+    background-image: url("../images/pests.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pest-overlay {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 20px;
+}
+
+.pest-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+/* ================= CONTACT PAGE ================= */
+
+.contact-hero {
+    min-height: 350px;
+    background-image: url("../images/harvest.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-overlay {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 20px;
+}
+
+.support-box {
+    padding: 25px;
+    background: #f4fbf4;
+    border-radius: 12px;
+}
+
+#contactForm .form-control,
+#contactForm .form-select {
+    padding: 12px;
+}
+
+#contactForm .form-control:focus,
+#contactForm .form-select:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.15);
+}
+
+/* ================= MAP ================= */
+
+.map-container {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ================= FAQ ================= */
+
+.faq-box {
+    padding: 25px;
+    border-radius: 12px;
+    background: #f8f9fa;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+/* ================= LIVE DATE & TIME ================= */
+
+.live-time {
+    background: #f1f8f3;
+    color: #198754;
+    font-weight: 600;
+    font-size: 16px;
+}
